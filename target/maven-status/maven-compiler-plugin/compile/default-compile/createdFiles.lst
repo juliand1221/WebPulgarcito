@@ -1,0 +1,7 @@
+controlador\RegistroServlet.class
+com\mycompany\webpulgarcito\JakartaRestConfiguration.class
+com\mycompany\webpulgarcito\resources\JakartaEE10Resource.class
+modelo\UsuarioDAO.class
+modelo\Usuario.class
+conexion\ConexionBD.class
+controlador\LoginServlet.class
